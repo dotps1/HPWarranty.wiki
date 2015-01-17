@@ -1,4 +1,4 @@
-```PowerShell
+```
 .SYNOPSIS
     Uses the HP ISEE Web Services to retrieve warranty information.
 .DESCRIPTION
