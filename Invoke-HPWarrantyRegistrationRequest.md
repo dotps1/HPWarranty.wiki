@@ -1,4 +1,4 @@
-```PowerShell
+```
 .SYNOPSIS
     Creates a session with HP ISEE Web Services.
 .DESCRIPTION
