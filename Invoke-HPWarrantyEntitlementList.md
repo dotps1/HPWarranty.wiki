@@ -17,6 +17,8 @@
     The serial number of a Hewlett-Packard System.
 .PARAMETER ProductID
     The product ID/number or (SKU) of a Hewlett-Packard System.
+.PARAMETER PathToExportFullXml
+    Specify a full path to export the entire entitlement response for the system.
 .EXAMPLE
     PS C:\> Invoke-HPWarrantyEntitlementList
 
