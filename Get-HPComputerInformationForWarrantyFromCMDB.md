@@ -6,7 +6,7 @@ Gets the needed information from a Configuration Manager database to execute war
 
 ## **Syntax**
 
-<pre style="margin-left: 40px;">Get-HPComputerInformationForWarrantyFromCMDB [[-SqlServer] <String>] [[-ConnectionPort] <Int32>] [-Database] <String> [-IntergratedSecurity] [-InformationAction <ActionPreference>] [-InformationVariable <String>] [<CommonParameters>]
+<pre style="margin-left: 40px;">Get-HPComputerInformationForWarrantyFromCMDB [[-SqlServer] <String>] [[-ConnectionPort] <Int32>] [-Database] <String> [-IntergratedSecurity] [<CommonParameters>]
 
 </pre>
 
@@ -111,4 +111,4 @@ ProductModel        : HP ProBook 6475b</pre>
 
 ## **Related links**
 
-Project Home Page [http://dotps1.github.io/HPWarranty](http://dotps1.github.io/HPWarranty)
+[Project Home Page](http://dotps1.github.io/HPWarranty)
