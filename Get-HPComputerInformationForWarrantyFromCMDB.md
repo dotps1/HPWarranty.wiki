@@ -6,8 +6,9 @@ Gets the needed information from a Configuration Manager database to execute war
 
 ## **Syntax**
 
-```Get-HPComputerInformationForWarrantyFromCMDB [[-SqlServer] <String>] [[-ConnectionPort] <Int32>] [-Database] <String> [-IntergratedSecurity] [ <CommonParameters>]```
-</pre>
+```
+Get-HPComputerInformationForWarrantyFromCMDB [[-SqlServer] <String>] [[-ConnectionPort] <Int32>] [-Database] <String> [-IntergratedSecurity] [ <CommonParameters>]
+```
 
 ## **Description**
 
@@ -16,7 +17,7 @@ In order for the ProductModel property to be populated, the MS_SystemInformation
 
 ## **Parameters**
 
-### **-SqlServer** _<String>_
+### **-SqlServer** _\<String>_
 
 The SQL Server where the Microsoft System Center Configuration Manager database is located.
 
@@ -26,7 +27,7 @@ The SQL Server where the Microsoft System Center Configuration Manager database 
 * Accept pipeline input? false
 * Accept wildcard characters? false
 
-### **-ConnectionPort** _<Int32>_
+### **-ConnectionPort** _\<Int32>_
 
 The port in which to connect to the server, default is 1433.
 
@@ -36,7 +37,7 @@ The port in which to connect to the server, default is 1433.
 * Accept pipeline input? False
 * Accept wildcard characters? False
 
-### **-Database** _<String>_
+### **-Database** _\<String>_
 
 The name of the Microsoft System Center Configuration Manager database.
 
@@ -46,7 +47,7 @@ The name of the Microsoft System Center Configuration Manager database.
 * Accept pipeline input? False
 * Accept wildcard characters? False
 
-### **-IntergratedSecurity** _<SwitchParameter>_
+### **-IntergratedSecurity** _\<SwitchParameter>_
 
 Use current executing context credentials.
 
@@ -56,7 +57,7 @@ Use current executing context credentials.
 * Accept pipeline input? False
 * Accept wildcard characters? False
 
-### **-CommonParameters**
+### **\<CommonParameters>**
 
 This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
