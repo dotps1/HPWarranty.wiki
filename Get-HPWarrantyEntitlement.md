@@ -6,13 +6,13 @@ Gets a warranty entitlement from Hewlett-Packard.
 
 ## **Syntax**
 
-<pre style="margin-left: 40px;">Get-HPWarrantyEntitlement [-XmlExportPath <String>] [<CommonParameters>]
+```
+Get-HPWarrantyEntitlement [-XmlExportPath <String>] [<CommonParameters>]
 
 Get-HPWarrantyEntitlement [-ComputerName <String[]>] [-XmlExportPath <String>] [<CommonParameters>]
 
 Get-HPWarrantyEntitlement -ProductNumber <String> -SerialNumber <String> [-XmlExportPath <String>] [<CommonParameters>]
-
-</pre>
+```
 
 ## **Description**
 
@@ -21,47 +21,47 @@ This function is primarily used for server class systems.
 
 ## **Parameters**
 
-### **-XmlExportPath** _<String>_
+### **-XmlExportPath** _\<String>_
 
 Path to a location to export the entire reply envelope in XML.
 
-| Required? | False |
-| Position? | named |
-| Default value |
-| Accept pipeline input? | false |
-| Accept wildcard characters? | False |
+* Required? False
+* Position? Named
+* Default value:
+* Accept pipeline input? False
+* Accept wildcard characters? False
 
-### **-ComputerName** _<String[]>_
+### **-ComputerName** _\<String[]>_
 
 The name of a computer to get the SerialNumber and ProductNumber from using WMI.
 
-| Required? | False |
-| Position? | named |
-| Default value |
-| Accept pipeline input? | true (ByValue, ByPropertyName) |
-| Accept wildcard characters? | False |
+* Required? | False
+* Position? Named
+* Default value: $env:COMPUTERNAME
+* Accept pipeline input? True (ByValue, ByPropertyName)
+* Accept wildcard characters? False
 
-### **-SerialNumber** _<String>_
+### **-SerialNumber** _\<String>_
 
 A static serial number, must be used with the ProductNumber parameter.
 
-| Required? | True |
-| Position? | named |
-| Default value |
-| Accept pipeline input? | true (ByPropertyName) |
-| Accept wildcard characters? | False |
+* Required? True
+* Position? Named
+* Default value:
+* Accept pipeline input? True (ByPropertyName)
+* Accept wildcard characters? False
 
-### **-ProductNumber** _<String>_
+### **-ProductNumber** _\<String>_
 
 A static product number, must be used with the SerialNumber parameter.
 
-| Required? | True |
-| Position? | named |
-| Default value |
-| Accept pipeline input? | true (ByPropertyName) |
-| Accept wildcard characters? | False |
+* Required? True
+* Position? Named
+* Default value:
+* Accept pipeline input? True (ByPropertyName)
+* Accept wildcard characters? False
 
-### <CommonParameters>
+### **\<CommonParameters>**
 
 This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
