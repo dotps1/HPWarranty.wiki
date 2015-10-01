@@ -35,7 +35,7 @@ Path to a location to export the entire reply envelope in XML.
 
 The name of a computer to get the SerialNumber and ProductNumber from using WMI.
 
-* Required? | False
+* Required? False
 * Position? Named
 * Default value: $env:COMPUTERNAME
 * Accept pipeline input? True (ByValue, ByPropertyName)
