@@ -6,8 +6,7 @@ Gets the needed information from a Configuration Manager database to execute war
 
 ## **Syntax**
 
-<pre style="margin-left: 40px;">Get-HPComputerInformationForWarrantyFromCMDB [[-SqlServer] <String>] [[-ConnectionPort] <Int32>] [-Database] <String> [-IntergratedSecurity] [<CommonParameters>]
-
+```Get-HPComputerInformationForWarrantyFromCMDB [[-SqlServer] <String>] [[-ConnectionPort] <Int32>] [-Database] <String> [-IntergratedSecurity] [ <CommonParameters>]```
 </pre>
 
 ## **Description**
@@ -21,43 +20,43 @@ In order for the ProductModel property to be populated, the MS_SystemInformation
 
 The SQL Server where the Microsoft System Center Configuration Manager database is located.
 
-| Required? | False |
-| Position? | 0 |
-| Default value |
-| Accept pipeline input? | false |
-| Accept wildcard characters? | False |
+* Required? False
+* Position? 0
+* Default value: $env:COMPUTERNAME
+* Accept pipeline input? false
+* Accept wildcard characters? false
 
 ### **-ConnectionPort** _<Int32>_
 
 The port in which to connect to the server, default is 1433.
 
-| Required? | False |
-| Position? | 1 |
-| Default value |
-| Accept pipeline input? | false |
-| Accept wildcard characters? | False |
+* Required?  False
+* Position? 1
+* Default value: 1433
+* Accept pipeline input? False
+* Accept wildcard characters? False
 
 ### **-Database** _<String>_
 
 The name of the Microsoft System Center Configuration Manager database.
 
-| Required? | True |
-| Position? | 2 |
-| Default value |
-| Accept pipeline input? | false |
-| Accept wildcard characters? | False |
+* Required? True
+* Position? 2
+* Default value:
+* Accept pipeline input? False
+* Accept wildcard characters? False
 
 ### **-IntergratedSecurity** _<SwitchParameter>_
 
 Use current executing context credentials.
 
-| Required? | False |
-| Position? | named |
-| Default value |
-| Accept pipeline input? | false |
-| Accept wildcard characters? | False |
+* Required? False
+* Position? Named
+* Default value:
+* Accept pipeline input? False
+* Accept wildcard characters? False
 
-### <CommonParameters>
+### **-CommonParameters**
 
 This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
