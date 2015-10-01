@@ -105,4 +105,4 @@ GracePeriod                      : 0</pre>
 
 ## **Related links**
 
-Project Home Page
+[Project Home Page](http://dotps1.github.io/HPWarranty)
