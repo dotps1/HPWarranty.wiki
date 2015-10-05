@@ -1,105 +1,163 @@
-# **Get-HPIncWarrantyEntitlement**
+<h1 style="text-align: center;"><strong>Get-HPIncWarrantyEntitlement</strong></h1>
+<h2><strong>Synopsis</strong></h2>
+<p style="margin-left: 40px;">Gets a warranty entitlement from Hewlett-Packard Inc.</p>
+<h2><strong>Syntax</strong></h2>
+<pre style="margin-left: 40px;">Get-HPIncWarrantyEntitlement [-CountryCode &lt;String&gt;] [-XmlExportPath &lt;String&gt;] [&lt;CommonParameters&gt;]
 
-## **Synopsis**
+Get-HPIncWarrantyEntitlement [-ComputerName &lt;String[]&gt;] [-CountryCode &lt;String&gt;] [-XmlExportPath &lt;String&gt;] [&lt;CommonParameters&gt;]
 
-Gets a warranty entitlement from Hewlett-Packard Inc.
-
-## **Syntax**
-
-```
-Get-HPIncWarrantyEntitlement [-CountryCode <String>] [-XmlExportPath <String>] [<CommonParameters>]
-
-Get-HPIncWarrantyEntitlement [-ComputerName <String[]>] [-CountryCode <String>] [-XmlExportPath <String>]  [<CommonParameters>]
-
-Get-HPIncWarrantyEntitlement -ProductNumber <String> -SerialNumber <String> [-CountryCode <String>] [-XmlExportPath <String>] [<CommonParameters>]
-```
-
-## **Description**
-
-Uses a serial number and product number pair to get the warranty entitlement using the HPInc API.
-This function is primarily used for workstation class systems.
-
-## **Parameters**
-
-### **-CountryCode** _\<String>_
-
-The county value to invoke the warranty lookup with.
-
-* Required? False
-* Position? Named
-* Default value: EN
-* Accept pipeline input? False
-* Accept wildcard characters? False
-
-### **-XmlExportPath** _\<String>_
-
-Path to a location to export the entire reply envelope in XML.
-
-* Required? False
-* Position? Named
-* Default value:
-* Accept pipeline input? False
-* Accept wildcard characters? False
-
-### **-ComputerName** _\<String[]>_
-
-The name of a computer to get the SerialNumber and ProductNumber from using WMI.
-
-* Required? False
-* Position? Named
-* Default value: $env:COMPUTERNAME
-* Accept pipeline input? True (ByValue, ByPropertyName)
-* Accept wildcard characters? False
-
-### **-SerialNumber** _\<String>_
-
-A static serial number, must be used with the ProductNumber parameter.
-
-* Required? True
-* Position? Named
-* Default value:
-* Accept pipeline input? True (ByPropertyName)
-* Accept wildcard characters? False
-
-### **-ProductNumber** _\<String>_
-
-A static product number, must be used with the SerialNumber parameter.
-
-* Required? True
-* Position? Named
-* Default value:
-* Accept pipeline input? True (ByPropertyName)
-* Accept wildcard characters? False
-
-### **\<CommonParameters>**
-
-This cmdlet supports the common parameters: Verbose, Debug,
-ErrorAction, ErrorVariable, WarningAction, WarningVariable,
-OutBuffer, PipelineVariable, and OutVariable. For more information, see
-about_CommonParameters ([http://go.microsoft.com/fwlink/?LinkID=113216](http://go.microsoft.com/fwlink/?LinkID=113216)).
-
-## **Inputs**
-
-[System.String](https://msdn.microsoft.com/en-us/library/system.string(v=vs.110).aspx)
-
-Represents text as a series of Unicode characters.
-
-## **Outputs**
-
-[System.Management.Automation.PSCustomObject](https://msdn.microsoft.com/en-us/library/system.management.automation.pscustomobject(v=vs.85).aspx)
-
-Serves as a placeholder object that is used when the PSObject constructor, which has no parameters, is used.
-
-## **Notes**
-
-Use the Get-HPWarrantyEntitlment cmdlet for server class systems.
-
-## **Examples**
-
-### Example 1
-
-<pre style="margin-left: 40px;">PS C:\> Get-HPIncWarrantyEntitlment</pre>
-
+Get-HPIncWarrantyEntitlement -ProductNumber &lt;String&gt; -SerialNumber &lt;String&gt; [-CountryCode &lt;String&gt;] [-XmlExportPath &lt;String&gt;] [&lt;CommonParameters&gt;]
+</pre>
+<h2><strong>Description</strong></h2>
+<p style="margin-left: 40px;">Uses a serial number and product number pair to get the warranty entitlement using the HPInc API.<br />
+This function is primarily used for workstation class systems.</p>
+<h2><strong>Parameters</strong></h2>
+<h3><strong>-CountryCode</strong> <em style="font-weight: 100;">&lt;String&gt;</em></h3>
+<p style="margin-left: 40px; text-align: left;">The county value to invoke the warranty lookup with.  Default value is EN.</p>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>False</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>Named</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>False</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>False</td>
+		</tr>
+	</tbody>
+</table>
+<h3><strong>-XmlExportPath</strong> <em style="font-weight: 100;">&lt;String&gt;</em></h3>
+<p style="margin-left: 40px; text-align: left;">Path to a location to export the entire reply envelope in XML.</p>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>False</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>Named</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>False</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>False</td>
+		</tr>
+	</tbody>
+</table>
+<h3><strong>-ComputerName</strong> <em style="font-weight: 100;">&lt;String[]&gt;</em></h3>
+<p style="margin-left: 40px; text-align: left;">The name of a computer to get the SerialNumber and ProductNumber from using WMI.</p>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>False</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>Named</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>True (ByValue)</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>False</td>
+		</tr>
+	</tbody>
+</table>
+<h3><strong>-SerialNumber</strong> <em style="font-weight: 100;">&lt;String&gt;</em></h3>
+<p style="margin-left: 40px; text-align: left;">A static serial number, must be used with the ProductNumber parameter.</p>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>True</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>Named</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>True (ByPropertyName)</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>False</td>
+		</tr>
+	</tbody>
+</table>
+<h3><strong>-ProductNumber</strong> <em style="font-weight: 100;">&lt;String&gt;</em></h3>
+<p style="margin-left: 40px; text-align: left;">A static product number, must be used with the SerialNumber parameter.</p>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>True</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>Named</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>True (ByPropertyName)</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>False</td>
+		</tr>
+	</tbody>
+</table>
+<h3>&lt;CommonParameters&gt;</h3>
+<p style="margin-left: 40px;">This cmdlet supports the common parameters: Verbose, Debug,<br />
+ErrorAction, ErrorVariable, WarningAction, WarningVariable,<br />
+OutBuffer, PipelineVariable, and OutVariable. For more information, see<br />
+about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>).</p>
+<h2><strong>Inputs</strong></h2>
+<p style="margin-left: 40px;"><a href="https://msdn.microsoft.com/en-us/library/system.string(v=vs.110).aspx">System.String</a></p>
+<p style="margin-left: 80px;">Represents text as a series of Unicode characters.</p>
+<h2><strong>Outputs</strong></h2>
+<p style="margin-left: 40px;"><a href="https://msdn.microsoft.com/en-us/library/system.management.automation.pscustomobject(v=vs.85).aspx">System.Management.Automation.PSCustomObject</a></p>
+<p style="margin-left: 80px;">Serves as a placeholder object that is used when the PSObject constructor, which has no parameters, is used. </p>
+<h2><strong>Notes</strong></h2>
+<p style="margin-left: 40px;">Use the Get-HPWarrantyEntitlment cmdlet for server class systems.</p>
+<h2><strong>Examples</strong></h2>
+<h3>Example 1</h3>
+<pre style="margin-left: 40px;">PS C:\&gt; Get-HPIncWarrantyEntitlment</pre>
 <pre style="margin-left: 40px;">SerialNumber                     : ABCDE12345
 ProductNumber                    : F2R10UT#ABA
 ProductLineDescription           : Commercial Notebooks
@@ -112,11 +170,8 @@ WarrantyDeterminationDescription : Ship date
 WarrantyDeterminationCode        : 26
 WarrantyExtension                : 0
 GracePeriod                      : 0</pre>
-
-### Example 2
-
-<pre style="margin-left: 40px;">PS C:\> Get-Get-HPComputerInformationForWarrantyFromCMDB -SqlServer 'SCCM.domain.org' -Database 'CM_123' -IntergratedSecurity | Foreach-Object { Get-HPIncWarrantyEntitlement -SerialNumber $_.SerialNumber -ProductNumber $_.ProductNumber }</pre>
-
+<h3>Example 2</h3>
+<pre style="margin-left: 40px;">PS C:\&gt; Get-Get-HPComputerInformationForWarrantyFromCMDB -SqlServer &apos;SCCM.domain.org&apos; -Database &apos;CM_123&apos; -IntergratedSecurity | Foreach-Object { Get-HPIncWarrantyEntitlement -SerialNumber $_.SerialNumber -ProductNumber $_.ProductNumber }</pre>
 <pre style="margin-left: 40px;">SerialNumber                     : ABCDE12345
 ProductNumber                    : F2R10UT#ABA
 ProductLineDescription           : Commercial Notebooks
@@ -142,7 +197,7 @@ WarrantyDeterminationDescription : Ship date
 WarrantyDeterminationCode        : 26
 WarrantyExtension                : 0
 GracePeriod                      : 0</pre>
-
-## **Related links**
-
-[Project Home Page](http://dotps1.github.io/HPWarranty)
+<h2><strong>Related links</strong></h2>
+<p style="margin-left: 40px;">
+	<a href="http://dotps1.github.io/HPWarranty">Project Home Page</a><br />
+</p>
