@@ -26,7 +26,7 @@ This function is primarily used for workstation class systems.</p>
 		</tr>
 		<tr>
 			<td>Default value</td>
-			<td>&nbsp;</td>
+			<td>US</td>
 		</tr>
 		<tr>
 			<td>Accept pipeline input?</td>
