@@ -2,7 +2,7 @@
 <h2><strong>Synopsis</strong></h2>
 <p style="margin-left: 40px;">Gets the needed information from a Configuration Manager database to execute warranty lookups.</p>
 <h2><strong>Syntax</strong></h2>
-<pre style="margin-left: 40px;">Get-HPSystemInformationFromCMDB [[-SqlServer] &lt;String&gt;] [[-ConnectionPort] &lt;Int32&gt;] [-Database] &lt;String&gt; [-IntergratedSecurity] [[-ComputerName] &lt;String&gt;] [-InformationAction &lt;ActionPreference&gt;] [-InformationVariable &lt;String&gt;] [&lt;CommonParameters&gt;]
+<pre style="margin-left: 40px;">Get-HPSystemInformationFromCMDB [[-SqlServer] &lt;String&gt;] [[-ConnectionPort] &lt;Int32&gt;] [-Database] &lt;String&gt; [-IntergratedSecurity] [[-ComputerName] &lt;String&gt;] [&lt;CommonParameters&gt;]
 </pre>
 <h2><strong>Description</strong></h2>
 <p style="margin-left: 40px;">Queries the SQL Server where the Microsoft System Center Configuration Manager database resides.<br />
