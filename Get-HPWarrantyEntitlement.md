@@ -2,16 +2,43 @@
 <h2><strong>Synopsis</strong></h2>
 <p style="margin-left: 40px;">Gets a warranty entitlement from Hewlett-Packard.</p>
 <h2><strong>Syntax</strong></h2>
-<pre style="margin-left: 40px;">Get-HPWarrantyEntitlement [-XmlExportPath &lt;String&gt;] [&lt;CommonParameters&gt;]
+<pre style="margin-left: 40px;">Get-HPWarrantyEntitlement [-CountryCode &lt;String&gt;] [-XmlExportPath &lt;String&gt;] [&lt;CommonParameters&gt;]
 
-Get-HPWarrantyEntitlement [-ComputerName &lt;String[]&gt;] [-XmlExportPath &lt;String&gt;] [&lt;CommonParameters&gt;]
+Get-HPWarrantyEntitlement [-ComputerName &lt;String[]&gt;] [-CountryCode &lt;String&gt;] [-XmlExportPath &lt;String&gt;] [&lt;CommonParameters&gt;]
 
-Get-HPWarrantyEntitlement -ProductNumber &lt;String&gt; -SerialNumber &lt;String&gt; [-XmlExportPath &lt;String&gt;] [&lt;CommonParameters&gt;]
+Get-HPWarrantyEntitlement -ProductNumber &lt;String&gt; -SerialNumber &lt;String&gt; [-CountryCode &lt;String&gt;] [-XmlExportPath &lt;String&gt;] [&lt;CommonParameters&gt;]
+
 </pre>
 <h2><strong>Description</strong></h2>
 <p style="margin-left: 40px;">Uses a serial number and product number pair to get the warranty entitlement using the HP ISEE API.<br />
 This function is primarily used for server class systems.</p>
 <h2><strong>Parameters</strong></h2>
+<h3><strong>-CountryCode</strong> <em style="font-weight: 100;">&lt;String&gt;</em></h3>
+<p style="margin-left: 40px; text-align: left;">The county value to invoke the warranty lookup with.</p>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>False</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>Named</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>EN</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>False</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>False</td>
+		</tr>
+	</tbody>
+</table>
 <h3><strong>-XmlExportPath</strong> <em style="font-weight: 100;">&lt;String&gt;</em></h3>
 <p style="margin-left: 40px; text-align: left;">Path to a location to export the entire reply envelope in XML.</p>
 <table border="1" style="margin-left: 40px;">
