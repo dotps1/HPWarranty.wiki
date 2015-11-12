@@ -112,8 +112,8 @@ In order for the ProductModel property to be populated, the MS_SystemInformation
 		</tr>
 	</tbody>
 </table>
-<h3><strong>-ComputerName</strong> <em style="font-weight: 100;">&lt;String&gt;</em></h3>
-<p style="margin-left: 40px; text-align: left;">Filter returned results to matching computer name(s).</p>
+<h3><strong>-ComputerName</strong> <em style="font-weight: 100;">&lt;String[]&gt;</em></h3>
+<p style="margin-left: 40px; text-align: left;">Only retrieve System Information for computer(s) containing the specified value(s).<p>
 <table border="1" style="margin-left: 40px;">
 	<tbody>
 		<tr>
@@ -130,7 +130,7 @@ In order for the ProductModel property to be populated, the MS_SystemInformation
 		</tr>
 		<tr>
 			<td>Accept pipeline input?</td>
-			<td>False</td>
+			<td>True (ByPropertyName)</td>
 		</tr>
 		<tr>
 			<td>Accept wildcard characters?</td>
